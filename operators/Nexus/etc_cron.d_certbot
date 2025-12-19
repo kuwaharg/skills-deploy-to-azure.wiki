@@ -1,0 +1,1 @@
+10 3 * * 2 root certbot renew --server https://acme.sectigo.com/v2/InCommonRSAOV --config-dir /etc/acme --logs-dir /var/log/acme --work-dir /var/lib/acme | /usr/bin/mailx -s "nexus.ci.psu.edu certbot status" umg-up.infra-ai-app-platforms-k8s.certs@psu.edu
